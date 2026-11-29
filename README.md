@@ -1,36 +1,54 @@
-# Hi, I'm Jyothi Prajith 👋
+# Jyothi Prajith
 
-**Systems-focused software engineer in training | Rust · C · Linux · Developer Tools**
+**Systems software · Rust · C · Linux · Operating systems · Developer tools**
 
-I'm a Computer Science undergraduate at **Geethanjali Institute of Science and Technology, Nellore, India**. I enjoy understanding how software works beneath its abstractions and turning that understanding into practical tools.
+I'm a Computer Science undergraduate at Geethanjali Institute of Science and Technology, Nellore, India (B.Tech CSE, expected 2029). I focus on understanding software beneath its abstractions and building practical engineering tools.
 
-My focus is **systems programming, Linux, operating-system fundamentals, developer tooling, and reliable infrastructure**. I learn by building, testing, debugging, and documenting real software.
+My current direction is systems programming: Rust and C, Linux internals, operating-system concepts, terminal tooling, and reliable infrastructure. I learn by implementing, testing, debugging, and documenting real software.
 
-## Currently building and learning
+## Current work
 
-- **[TermExplorer](https://github.com/jyothiprajith1323/TermExplorer)** — A Rust-based Linux developer workstation combining file management, code editing, an embedded PTY terminal, multi-format previews, system monitoring, and Git workflows.
-- **[Terminus-OS](https://github.com/jyothiprajith1323/Terminus-OS)** — A hobby operating-system project for exploring kernel development and low-level systems concepts.
-- **Systems fundamentals** — Strengthening C, Rust, Linux, processes, memory, filesystems, and OS concepts.
-- **CraftLanee** — Contributing across system architecture, Android development, and DevOps since August 2026.
+- **Systems Engineer — CraftLanee:** contributing across system architecture, backend and AWS infrastructure, Android development, and DevOps.
+- **Open-source systems tooling:** building and maintaining TermExplorer, a Rust-based Linux developer workstation.
+- **Operating-system exploration:** developing Terminus-OS, an early-stage hobby OS written in Rust.
 
-## Technical interests
+## Selected projects
+
+### [TermExplorer](https://github.com/jyothiprajith1323/TermExplorer)
+
+A keyboard-driven Linux developer workstation in Rust, combining file management, code editing, an embedded PTY terminal, system monitoring, Git workflows, and multi-format previews. Built with ratatui and portable-pty; v1.1.0 GA.
+
+[Documentation](https://jyothiprajith1323.github.io/TermExplorer/)
+
+### [Terminus-OS](https://github.com/Terminus-OS/Terminus-OS)
+
+An early-stage Rust hobby operating system for exploring kernels, memory management, filesystems, networking, and low-level architecture.
+
+### [ReconAI](https://github.com/prajith1323/ReconAI)
+
+A Python-based OSINT reconnaissance tool for domain and subdomain discovery, public-source intelligence collection, NLP/AI-assisted analysis, and report generation.
+
+### [Rustbound](https://github.com/jyothiprajith1323/Rustbound)
+
+An industrial automation simulation prototype where Rust programs are compiled to WebAssembly and executed in a deterministic simulation using Bevy and Wasmi.
+
+## Technical focus
 
 - **Languages:** Rust, C, Python, Java
-- **Systems:** Linux, operating-system fundamentals, processes, memory, filesystems, command-line tooling
-- **Engineering:** Backend development, system architecture, databases, DevOps, CI/CD, cloud infrastructure
-- **Security:** Cybersecurity fundamentals and OSINT tooling
+- **Systems:** Linux, operating-system fundamentals, processes, memory, filesystems, terminal applications
+- **Developer tooling:** ratatui, portable-pty, Git, WebAssembly
+- **Infrastructure:** system architecture, backend development, AWS, CI/CD, DevOps, databases
+- **Security:** OSINT and cybersecurity fundamentals
 
 ## Recognition
 
-- **Jury's Choice Award** — CodeSprint 2026, an 8-hour national-level hackathon.
+- **Jury's Choice Award — CodeSprint 2026**, an 8-hour national-level hackathon at Audisankara.
 
-## Find me
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/jyothi-prajith-72006635b/)
 - [GitHub](https://github.com/jyothiprajith1323)
-- [TermExplorer](https://github.com/jyothiprajith1323/TermExplorer)
 - [TermExplorer documentation](https://jyothiprajith1323.github.io/TermExplorer/)
+- [ORCID](https://orcid.org/0009-0009-3260-4451)
 
----
-
-*Building systems, learning deeply, and sharing what I discover.*
+*Building systems, learning deeply, and sharing the engineering process.*
