@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Jyothi Prajith 👋
 
-<!--
-**jyothiprajith1323/jyothiprajith1323** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems-focused software engineer in training | Rust · C · Linux · Developer Tools**
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate at **Geethanjali Institute of Science and Technology, Nellore, India**. I enjoy understanding how software works beneath its abstractions and turning that understanding into practical tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is **systems programming, Linux, operating-system fundamentals, developer tooling, and reliable infrastructure**. I learn by building, testing, debugging, and documenting real software.
+
+## Currently building and learning
+
+- **[TermExplorer](https://github.com/jyothiprajith1323/TermExplorer)** — A Rust-based Linux developer workstation combining file management, code editing, an embedded PTY terminal, multi-format previews, system monitoring, and Git workflows.
+- **[Terminus-OS](https://github.com/jyothiprajith1323/Terminus-OS)** — A hobby operating-system project for exploring kernel development and low-level systems concepts.
+- **Systems fundamentals** — Strengthening C, Rust, Linux, processes, memory, filesystems, and OS concepts.
+- **CraftLanee** — Contributing across system architecture, Android development, and DevOps since August 2026.
+
+## Technical interests
+
+- **Languages:** Rust, C, Python, Java
+- **Systems:** Linux, operating-system fundamentals, processes, memory, filesystems, command-line tooling
+- **Engineering:** Backend development, system architecture, databases, DevOps, CI/CD, cloud infrastructure
+- **Security:** Cybersecurity fundamentals and OSINT tooling
+
+## Recognition
+
+- **Jury's Choice Award** — CodeSprint 2026, an 8-hour national-level hackathon.
+
+## Find me
+
+- [LinkedIn](https://www.linkedin.com/in/jyothi-prajith-72006635b/)
+- [GitHub](https://github.com/jyothiprajith1323)
+- [TermExplorer](https://github.com/jyothiprajith1323/TermExplorer)
+- [TermExplorer documentation](https://jyothiprajith1323.github.io/TermExplorer/)
+
+---
+
+*Building systems, learning deeply, and sharing what I discover.*
