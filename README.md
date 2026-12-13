@@ -28,7 +28,7 @@ An early-stage Rust hobby operating system for exploring kernels, memory managem
 
 ### [ReconAI](https://github.com/prajith1323/ReconAI)
 
-A Python-based OSINT reconnaissance tool for domain and subdomain discovery, public-source intelligence collection, NLP/AI-assisted analysis, and report generation.
+A Python-based OSINT reconnaissance prototype for domain and subdomain discovery, public-source intelligence collection, NLP/AI-assisted analysis, and report generation (lookup modules currently return placeholder data).
 
 ### [Rustbound](https://github.com/jyothiprajith1323/Rustbound)
 
