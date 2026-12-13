@@ -2,6 +2,8 @@
 
 **Systems software · Rust · C · Linux · Operating systems · Developer tools**
 
+**Portfolio: [jyothiprajith1323.github.io](https://jyothiprajith1323.github.io/)**
+
 I'm a Computer Science undergraduate at Geethanjali Institute of Science and Technology, Nellore, India (B.Tech CSE, expected 2029). I focus on understanding software beneath its abstractions and building practical engineering tools.
 
 My current direction is systems programming: Rust and C, Linux internals, operating-system concepts, terminal tooling, and reliable infrastructure. I learn by implementing, testing, debugging, and documenting real software.
@@ -46,6 +48,7 @@ An industrial automation simulation prototype where Rust programs are compiled t
 
 ## Connect
 
+- [Portfolio](https://jyothiprajith1323.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/jyothi-prajith-72006635b/)
 - [GitHub](https://github.com/jyothiprajith1323)
 - [TermExplorer documentation](https://jyothiprajith1323.github.io/TermExplorer/)
