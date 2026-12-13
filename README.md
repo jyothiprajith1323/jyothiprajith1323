@@ -22,6 +22,16 @@ A keyboard-driven Linux developer workstation in Rust, combining file management
 
 [Documentation](https://jyothiprajith1323.github.io/TermExplorer/)
 
+### [Codex Advisor](https://github.com/jyothiprajith1323/codex-advisor)
+
+A local Codex skill and terminal companion (Bash, Python) that classifies an engineering task, recommends a model and reasoning effort, plans verification and bounds escalation after a repeated failure. It recommends only: it does not switch the active model or read account limits. v0.1.0, MIT.
+
+[Case study](https://jyothiprajith1323.github.io/projects/codex-advisor/)
+
+### [Rustbound](https://github.com/jyothiprajith1323/Rustbound)
+
+An industrial automation simulation prototype where Rust programs are compiled to WebAssembly and executed in a deterministic simulation using Bevy and Wasmi.
+
 ### [Terminus-OS](https://github.com/Terminus-OS/Terminus-OS)
 
 An early-stage Rust hobby operating system for exploring kernels, memory management, filesystems, networking, and low-level architecture.
@@ -29,10 +39,6 @@ An early-stage Rust hobby operating system for exploring kernels, memory managem
 ### [ReconAI](https://github.com/prajith1323/ReconAI)
 
 A Python-based OSINT reconnaissance prototype for domain and subdomain discovery, public-source intelligence collection, NLP/AI-assisted analysis, and report generation (lookup modules currently return placeholder data).
-
-### [Rustbound](https://github.com/jyothiprajith1323/Rustbound)
-
-An industrial automation simulation prototype where Rust programs are compiled to WebAssembly and executed in a deterministic simulation using Bevy and Wasmi.
 
 ## Technical focus
 
