@@ -66,6 +66,14 @@ I build systems software and developer tools, with an emphasis on Rust, C, Linux
 
 Earlier exploration: [ReconAI](https://github.com/prajith1323/ReconAI) — an OSINT reconnaissance prototype; lookup modules currently return placeholder data.
 
+<!-- systems-lab:start -->
+## SYSTEMS.LAB
+
+<a href="https://github.com/jyothiprajith1323/SystemsLab"><img width="900" alt="SYSTEMS.LAB progress: 0.0% of the core curriculum, 0 of 77 competencies" src="https://raw.githubusercontent.com/jyothiprajith1323/SystemsLab/main/progress/profile-card.svg"></a>
+
+A systems-engineering curriculum with test-verified progress: Linux, C, concurrency, networking, operating systems and Rust. Current phase: Linux and Toolchain Foundations · verified projects: none yet · [repository](https://github.com/jyothiprajith1323/SystemsLab)
+<!-- systems-lab:end -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jyothiprajith1323/jyothiprajith1323/main/assets/focus-v2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jyothiprajith1323/jyothiprajith1323/main/assets/focus-v2-light.svg">
